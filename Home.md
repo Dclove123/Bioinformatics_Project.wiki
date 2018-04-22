@@ -2,4 +2,3 @@
 
 _by Kelly Sim, Kevin Valdez, and Ghenica-Rose Delfin_
 
-# Introduction
