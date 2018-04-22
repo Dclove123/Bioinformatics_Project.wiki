@@ -1,5 +1,5 @@
 * [Home](https://github.com/Dclove123/Bioinformatics_Project/wiki/Home)
-* [ntroduction](https://github.com/Dclove123/Bioinformatics_Project/wiki/Introduction)
+* [Introduction](https://github.com/Dclove123/Bioinformatics_Project/wiki/Introduction)
 * [Methods](https://github.com/Dclove123/Bioinformatics_Project/wiki/Methods)
 * [Results](https://github.com/Dclove123/Bioinformatics_Project/wiki/Results)
 * [Discussion](https://github.com/Dclove123/Bioinformatics_Project/wiki/Discussion)
