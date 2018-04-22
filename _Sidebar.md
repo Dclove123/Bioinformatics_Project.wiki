@@ -1,0 +1,6 @@
+* [Home](https://github.com/Dclove123/Bioinformatics_Project/wiki/Home)
+* [Discussion](https://github.com/Dclove123/Bioinformatics_Project/wiki/Discussion)
+* [Methods](https://github.com/Dclove123/Bioinformatics_Project/wiki/Methods)
+* [Results](https://github.com/Dclove123/Bioinformatics_Project/wiki/Resutls)
+* [Databases](https://github.com/Dclove123/Bioinformatics_Project/wiki/Databases)
+* [References(https://github.com/Dclove123/Bioinformatics_Project/wiki/References)
