@@ -1,3 +1,3 @@
-## About the Databases used in this project
+### About the Databases used in this project
 
 - **[IMGT®](http://www.imgt.org/), the international ImMunoGeneTics Information System.** A universal referencing system that contains several databases for immunogenetics and immunoinformatics resources. The specific site used was **[IMGT/LIGM-DB](http://www.imgt.org/ligmdb/)**, which contains nucleotide sequences of immunoglobulins (antibodies) and T-cell receptors.
