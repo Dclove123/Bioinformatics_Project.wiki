@@ -8,4 +8,6 @@ The structure of an IG is Y-shaped and consists of two heavy chains and two ligh
 ## Hidden Markov Models
 Hidden Markov Models (HMM)
 
+### Viterbi Algorithm
+
 
