@@ -6,8 +6,9 @@ The structure of an IG is Y-shaped and consists of two heavy chains and two ligh
 ![Basic Antibody Structure](http://www.infobarrel.com/media/image/186285.PNG)
 
 ## Hidden Markov Models
-Hidden Markov Models (HMM)
+A Hidden Markov Model (HMM) provides a systematic view of Markov processed with both observed and hidden states. It is a commonly used statistical model in biology.
 
 ### Viterbi Algorithm
+The Viterbi Algorithm is a type of dynamic programming algorithm used to determine the most likely sequence of hidden states that would give the observed events. It is often used with Hidden Markov Models.
 
 
