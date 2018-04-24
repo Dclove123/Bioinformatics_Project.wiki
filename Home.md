@@ -1,4 +1,4 @@
-## BCH339N Project
+![](file:///C:/Unity%20Projects/My%20First%20Game/Assets/Images/background.png)## BCH339N Project
 
 _by Kelly Sim, Kevin Valdez, and Ghenica-Rose Delfin_
 
