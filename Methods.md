@@ -1,8 +1,19 @@
 ## Data Acquisition
-Using the database IMGT and light chain sequences were extracted. In addition, C-chain sequences and V-domain sequences were pulled to create amino acid frequencies. The frequencies would be used as the hidden states of the HMM.
+For the Hidden Markov Model, the observed states were the domains (C and V) while the hidden states were the amino acid frequencies.
 
-A Viterbi algorithm was built from scratch with the constraints that the light chain sequences all start in the Variable-domain section and once there is a switch from variable to constant it will not revert back.
+_(Insert HMM)_
 
-Extracted full light chain sequences were run through algorithm and recorded. 
+Amino acid sequences were acquired in FASTA format from the IMGT/LIGM database where the search entries consisted of the C (constant) domain and the V (variable) domain _of the light chain_. These sequences came from the antibodies of humans and _Oncorhynchus mykiss_ (Rainbow trout), each of which had varying lengths. 
 
-Predicted sequences were compared to experimental sequences and the accuracy of the algorithm was calculated. Manually, sequences that in the IMGT database had their C-domains listed were then used to create the experimental sequences that were used to compare.
+After the sequences were acquired, Python programs were created in order to:
+- Appropriately format the obtained FASTA files to better read the sequences
+- Determine the amino acid frequencies of each sequence
+- Perform the Viterbi algorithm
+
+The sequences were run through the Viterbi algorithm using a Python program to obtain the most-likely state sequences. However, this was done with the constraint that the light chain sequences all begin from the variable domain and that once the variable states switched to constant states, it will not revert back.
+
+The sequences with C-domains listed in the database were used to create the experimental sequences for comparison to the Viterbi state sequences. This was done in order to test the accuracy of the algorithm.
+
+
+
+
