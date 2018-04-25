@@ -2,7 +2,7 @@
 
 _by Ghenica-Rose Delfin, Kelly Sim, and Kevin Valdez_
 
-In this project, we look at diverse species and their amino acid sequences for their antibody light chain C-and V-domains. The amino acid frequencies of each species were obtained and then implemented into a Hidden Markov Model. In doing so, we are able to use the Viterbi algorithm to predict which sections in the amino acid sequence are of the V-domain and the C-domain.
+In this project, we compared _Homo sapiens_ and _Oncorhynchus mykiss_(rainbow trout) amino acid sequences from the V- and C- domains of antibodies. Amino acid frequencies of each species were obtained from IMGT/LIGMDB and implemented into a Hidden Markov Model. In doing so, we were able to use the Viterbi algorithm to predict which sections in the amino acid sequence resided in the V-and C-domains.
 
 ![PyMOL Antibody Structure](https://github.com/Dclove123/Bioinformatics_Project/blob/master/Scripts/Output/1IGT.gif)
 
