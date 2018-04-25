@@ -6,14 +6,14 @@ The structure of an IG is Y-shaped and consists of two heavy chains and two ligh
 ![Basic Antibody Structure](https://www.thermofisher.com/us/en/home/life-science/antibodies/antibodies-learning-center/antibodies-resource-library/antibody-methods/immunoglobulin-structure-classes/jcr:content/MainParsys/image_f4e4.img.320.high.png/1513618475502.png)
 
 ## Hidden Markov Models
-Markov models provide a systematic view of dynamic systems with inter-transitional states. These states and can be analyzed to best determine their transitional probabilities. With a simple, basic Markov model, the only parameters of a given system that we're able to directly analyze are the visible, observed states.
+Markov models provide a systematic view of dynamic systems with inter-transitional states. These states can be analyzed to best determine their transitional probabilities. With a basic Markov model, the only parameters in a given system that are directly analyzable are the observed states.
 
-A Hidden Markov Model (HMM) however illustrates a dynamic system of both observed and _hidden_ states. It is a commonly used statistical model in biology and helps illustrate how these observed states may be specifically influenced by the hidden states in a given system. With HMMs, the hidden states determine the occurrence (or emission) of the system's observed states. Thus, transitional and emission probabilities can be obtained for the observed states.
+A Hidden Markov Model (HMM) however illustrates a dynamic system of both observed and _hidden_ states. It is a commonly used statistical model in biology that helps illustrate how observed states may be influenced by the hidden states of the system. With HMMs, the hidden states determine the occurrence (or emission) probability of the system's observed states. Thus, transitional and emission probabilities can be obtained from the observed states.
 
 ### Viterbi Algorithm
-The Viterbi Algorithm is a type of dynamic programming algorithm used to determine the most likely sequence of hidden states that would give the observed events. It is often used with Hidden Markov Models.
+The Viterbi Algorithm is a dynamic programming algorithm commonly used in Hidden Markov Models to determine the most likely observed sequence. 
 
-By using the Hidden Markov Model and the Viterbi algorithm to analyze a given system of observed and hidden states, we are able to obtain:
+By using Hidden Markov Models and Viterbi algorithms to analyze a given system of hidden and observed states, we are able to obtain:
 - A transition probability matrix
 - An emission probability matrix
 - A path matrix that illustrates the likely hidden state sequence
