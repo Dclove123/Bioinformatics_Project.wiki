@@ -11,7 +11,11 @@ Markov models provide a systematic view of dynamic systems with inter-transition
 A Hidden Markov Model (HMM) however illustrates a dynamic system of both observed and _hidden_ states. It is a commonly used statistical model in biology that helps illustrate how observed states may be influenced by the hidden states of the system. With HMMs, the hidden states determine the occurrence (or emission) probability of the system's observed states. Thus, transitional and emission probabilities can be obtained from the observed states.
 
 ### Viterbi Algorithm
-The Viterbi Algorithm is a dynamic programming algorithm commonly used in Hidden Markov Models to determine the most likely observed sequence. 
+The Viterbi Algorithm is a type of dynamic programming algorithm used to recursively determine the most likely sequence of hidden states that would give the observed events. It is often used with Hidden Markov Models.
+ 
+From the Viterbi Algorithm, a path matrix is created in order to determine the best scoring through a single path across each state. This is how the most likely sequence of hidden states is generated. Each entry into the matrix attempts to maximize the previous score, then transition from the previous state to the current state. Upon transitioning, the previous score is multiplied with the emission probability for the current state.
+ 
+Once the path matrix is constructed, a single path can be followed across each hidden state, following the largest score (which may alternate between observed states).
 
 By using Hidden Markov Models and Viterbi algorithms to analyze a given system of hidden and observed states, we are able to obtain:
 - A transition probability matrix
