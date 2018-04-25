@@ -1,7 +1,7 @@
 ## Data Acquisition
 For the Hidden Markov Model, the observed states are the Constant (C) and Variable (V) domains while the hidden states are the calculated amino acid frequencies. 
 
-_(Insert HMM)_
+![Antibody HMM](https://github.com/Dclove123/Bioinformatics_Project/blob/master/Data/BCH339N%20HMM.PNG)
 
 Amino acid sequences of various lengths were acquired in FASTA format from the IMGT/LIGM database. These C and V **light chain** domain sequences encode antibodies from humans and _Oncorhynchus mykiss_ (Rainbow trout).
 
