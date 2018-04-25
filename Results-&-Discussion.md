@@ -1,6 +1,7 @@
 ## Results
 
 [Final Aligned Output](https://github.com/Dclove123/Bioinformatics_Project/blob/master/Scripts/Output/FinalAlignedOutput.txt)
+
 Text version of the state sequences with the differences in transition labelled
 
 [[https://github.com/Dclove123/Bioinformatics_Project/blob/master/Scripts/Output/ViterbiVisualization.png]]
