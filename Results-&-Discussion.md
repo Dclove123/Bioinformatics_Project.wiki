@@ -1,5 +1,7 @@
 ## Results
-'''What the results are'''
+
+**What the results are**
+
 [Final Aligned Output](https://github.com/Dclove123/Bioinformatics_Project/blob/master/Scripts/Output/FinalAlignedOutput.txt)
 
 Text version of the state sequences with the differences in transition labelled
@@ -8,4 +10,4 @@ Text version of the state sequences with the differences in transition labelled
 Color coded results comparing the expected and algorithmically determined state sequences of the light domain.
 
 ## Discussion
-'''What the results mean'''
+**What the results mean**
