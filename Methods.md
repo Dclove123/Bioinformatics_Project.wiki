@@ -5,4 +5,4 @@ A Viterbi algorithm was built from scratch with the constraints that the light c
 
 Extracted full light chain sequences were run through algorithm and recorded. 
 
-Predicted sequences were compared to experimental sequences and the accuracy of the algorithm was calculated.
+Predicted sequences were compared to experimental sequences and the accuracy of the algorithm was calculated. Manually, sequences that in the IMGT database had their C-domains listed were then used to create the experimental sequences that were used to compare.
