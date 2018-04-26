@@ -1,13 +1,13 @@
 ## Immunoglobulins: L and V gene segments of the V-domain
 Immunoglobulins (IG or antibodies) are proteins primarily used by the organism's immune system to target and bind to specific antigens of potential pathogens (such as bacteria and viruses).
 
-The structure of an IG is Y-shaped and consists of two heavy and two light chains, classified and sectioned by their respective domains and regions. The regions of the IG include the _Fab_ region, which binds to the antigen; and the _Fc_ region, which is the base of the antibody that interacts with the other components of the immune system. The IG also has multiple domains, but the one in question is the variable (V) domain. This domain, like its name suggests, accounts for the specificity needed to recognize unique antigens. Within this domain there are up to 3 different regions: variable (V), joining (J) and diversity (D) regions. 
-
 ![Basic Antibody Structure](https://www.thermofisher.com/us/en/home/life-science/antibodies/antibodies-learning-center/antibodies-resource-library/antibody-methods/immunoglobulin-structure-classes/jcr:content/MainParsys/image_f4e4.img.320.high.png/1513618475502.png)
 
-Each V gene segment is preceded at its 5’ end by a signal or leader (L) peptide that guides the heavy or light chain through the endoplasmic reticulum. This L peptide is cleaved from the nascent light and heavy chains before the assembly of the final Ig molecule. 
+The structure of an IG is Y-shaped and consists of two heavy and two light chains, classified and sectioned by their respective domains and regions. The regions of the IG include the _Fab_ region, which binds to the antigen; and the _Fc_ region, which is the base of the antibody that interacts with the other components of the immune system. The IG also has multiple domains, but the one in question is the variable (V) domain. This domain, like its name suggests, accounts for the specificity needed to recognize unique antigens. Within this domain there are up to 3 different regions: variable (V), joining (J) and diversity (D) regions. 
 
 ![Antibody Structure](https://github.com/Dclove123/Bioinformatics_Project/blob/master/Scripts/Output/tmp4B108.jpg)
+
+Each V gene segment is preceded at its 5’ end by a signal or leader (L) peptide that guides the heavy or light chain through the endoplasmic reticulum. This L peptide is cleaved from the nascent light and heavy chains before the assembly of the final Ig molecule. 
 
 ## Hidden Markov Models
 Markov models provide a systematic view of dynamic systems with inter-transitional states. These states can be analyzed to best determine their transitional probabilities. With a basic Markov model, the only parameters in a given system that are directly analyzable are the observed states.
