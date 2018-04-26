@@ -1,7 +1,7 @@
 * [Home](https://github.com/Dclove123/Bioinformatics_Project/wiki/Home)
 * [Introduction](https://github.com/Dclove123/Bioinformatics_Project/wiki/Introduction)
+* [Troubleshooting](https://github.com/Dclove123/Bioinformatics_Project/wiki/Troubleshooting)
 * [Methods](https://github.com/Dclove123/Bioinformatics_Project/wiki/Methods)
 * [Results & Discussion](https://github.com/Dclove123/Bioinformatics_Project/wiki/Results-&-Discussion)
-* [Troubleshooting](https://github.com/Dclove123/Bioinformatics_Project/wiki/Troubleshooting)
 * [Databases](https://github.com/Dclove123/Bioinformatics_Project/wiki/Databases)
 * [References](https://github.com/Dclove123/Bioinformatics_Project/wiki/References)
