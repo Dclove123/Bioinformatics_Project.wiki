@@ -12,4 +12,5 @@ Stashed: Project 1a
 
 [[https://github.com/Dclove123/Bioinformatics_Project/blob/master/Scripts/Output/ViterbiVisualization.png]]
 
+
 Solution: Search through IGMT documentation for standard file naming and redefine the project
