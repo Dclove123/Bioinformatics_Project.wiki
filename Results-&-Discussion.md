@@ -14,7 +14,7 @@
 Text version of the experimental state sequences, viterbi calculated state sequences and error.
 
 [[https://github.com/Dclove123/Bioinformatics_Project/blob/master/Scripts/Output/Viterbigraph.PNG]]
-The error rate of the viterbi algorithm in bins of one-tenth the range
+**Figure 1.** The error rate of the viterbi algorithm in bins of one-tenth the range
 
-## Discussion
+# Discussion
 The purpose of the analysis was to create a functional and accurate viterbi algorithm using a Hidden Markov Model. Comparing the results of the viterbi algorithm with experimentally determined L-peptide sequences, the viterbi algorithm was able to predict the change in state with 98.1% of the sequences having an error of less than ~10%.
