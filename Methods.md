@@ -1,5 +1,5 @@
 ## Data Acquisition
-For the Hidden Markov Model, the observed states are the Leading (L) and Variable (V) gene segments while the hidden states are the calculated amino acid frequencies. 
+For the Hidden Markov Model, the observed states are the Leading (L) and Variable (V) regions while the hidden states are the calculated amino acid frequencies. 
 
 ![Antibody HMM](https://github.com/Dclove123/Bioinformatics_Project/blob/master/Data/BCH339N%20HMM(1).PNG)
 
@@ -10,6 +10,6 @@ After the sequences were acquired, Python programs were created in order to:
 - Determine the amino acid frequencies of each sequence
 - Perform the Viterbi algorithm
 
-The sequences were run through the Viterbi algorithm to obtain the most-likely state sequences. However, this was done with the constraint that gene segments will begin with a leading gene segment and transition to the V gene segment, without reverting back.
+The sequences were run through the Viterbi algorithm to obtain the most-likely state sequences. However, this was done with the constraint that gene segments will begin with an L region and transition to the V region, without reverting back.
 
 The LV gene sequences listed in the database were used to create experimental sequences for comparison to the Viterbi result states. This was done in order to test the accuracy of the algorithm.
