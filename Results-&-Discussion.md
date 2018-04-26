@@ -3,8 +3,11 @@
 
 
 [Amino Acid Frequencies of L-region](https://github.com/Dclove123/Bioinformatics_Project/blob/master/Scripts/Output/DatabaseLOut.txt)
+
 [Amino Acid Frequencies of V-region](https://github.com/Dclove123/Bioinformatics_Project/blob/master/Scripts/Output/DatabaseVOut.txt)
+
 [Plot of errors](https://github.com/Dclove123/Bioinformatics_Project/blob/master/Scripts/Output/viterbiPlot.xlsx)
+
 [Final Aligned Output](https://github.com/Dclove123/Bioinformatics_Project/blob/master/Scripts/Output/LVSeqOutAnalysis.txt)
 
 Text version of the experimental state sequences, viterbi calculated state sequences and error.
