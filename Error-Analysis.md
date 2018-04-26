@@ -8,6 +8,8 @@ Stashed: Project 1a
 
 [Amino Acid Frequencies of L-region](https://github.com/Dclove123/Bioinformatics_Project/blob/master/Scripts/Output/LSeqOut.txt)
 
+[Original Output File](https://github.com/Dclove123/Bioinformatics_Project/blob/master/Scripts/Output/FinalAlignedOutputC.txt)
+
 [[https://github.com/Dclove123/Bioinformatics_Project/blob/master/Scripts/Output/ViterbiVisualization.png]]
 
 Solution: Search through IGMT documentation for standard file naming 
