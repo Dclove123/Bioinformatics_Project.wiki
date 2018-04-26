@@ -1,4 +1,4 @@
-## Immunoglobulins: C-domains and V-domains
+## Immunoglobulins: L and V gene segments of the V-domain
 Immunoglobulins (IG or antibodies) are proteins primarily used by the organism's immune system to target and bind to specific antigens of potential pathogens (such as bacteria and viruses).
 
 The structure of an IG is Y-shaped and consists of two heavy and two light chains, classified and sectioned by their respective domains and regions. The regions of the IG include the _Fab_ region, which binds to the antigen; and the _Fc_ region, which is the base of the antibody that interacts with the other components of the immune system. The IG also has multiple domains, but the one in question is the variable (V) domain. This domain, like its name suggests, accounts for the specificity needed to recognize unique antigens. Within this domain there are up to 3 different regions: variable (V), joining (J) and diversity (D) regions. 
