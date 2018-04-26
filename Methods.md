@@ -1,7 +1,7 @@
 ## Data Acquisition
 For the Hidden Markov Model, the observed states are the Leading (L) and Variable (V) gene segments while the hidden states are the calculated amino acid frequencies. 
 
-![Antibody HMM](https://github.com/Dclove123/Bioinformatics_Project/blob/master/Data/BCH339N%20HMM.PNG)
+![Antibody HMM](https://github.com/Dclove123/Bioinformatics_Project/blob/master/Data/BCH339N%20HMM(1).PNG)
 
 Amino acid sequences of various lengths were acquired in FASTA format from the IMGT/LIGM database. These L and V gene segments encode part of the V region of antibodies in humans and _Oncorhynchus mykiss_ (Rainbow trout).
 
