@@ -1,5 +1,6 @@
 ### References
 
+- _5.PDF_. IPFW, http://users.ipfw.edu/blumenth/Immunology/Chptr5.PDF. Accessed 25 Apr. 2018.
 - _Annotated diagram of immunoglobulin structure. ThermoFisher_, •	
      https://www.thermofisher.com/us/en/ 
      home/life-science/antibodies/antibodies-learning-center/antibodies-resource-library/antibody-methods/ 
