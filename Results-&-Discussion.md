@@ -1,7 +1,7 @@
 ## Results
 
 
-
+#Output Data Files
 [Amino Acid Frequencies of L-region](https://github.com/Dclove123/Bioinformatics_Project/blob/master/Scripts/Output/DatabaseLOut.txt)
 
 [Amino Acid Frequencies of V-region](https://github.com/Dclove123/Bioinformatics_Project/blob/master/Scripts/Output/DatabaseVOut.txt)
