@@ -1,4 +1,4 @@
-## Determining Antibody Light-Chain C and V Domains using Hidden Markov Models and the Viterbi Algorithm
+## Determining L- and V- regions of an Antibody Amino Acid Sequence using Hidden Markov Models and the Viterbi Algorithm
 BCH339N Project
 
 _by Ghenica-Rose Delfin, Kelly Sim, and Kevin Valdez_
